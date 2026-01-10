@@ -1573,9 +1573,10 @@
       <links>
         <slidelink slideid="_player.5ZH8mbEOxz0" displaytext="Scène d&amp;apos;introduction" expand="true" type="slide">
           <links>
+            <slidelink slideid="_player.5ZH8mbEOxz0.6fhsWoZjnN3" displaytext="Intro" expand="false" type="slide" />
             <slidelink slideid="_player.5ZH8mbEOxz0.5hLBQkBWZTg" displaytext="Accueil 1" expand="false" type="slide" />
             <slidelink slideid="_player.5ZH8mbEOxz0.5tLAAtrDMEb" displaytext="Appels manqués" expand="false" type="slide" />
-            <slidelink slideid="_player.5ZH8mbEOxz0.6fhsWoZjnN3" displaytext="Messagerie" expand="false" type="slide" />
+            <slidelink slideid="_player.5ZH8mbEOxz0.6krnQoxJseb" displaytext="Messagerie" expand="false" type="slide" />
             <slidelink slideid="_player.5ZH8mbEOxz0.5YFGwbzqiHo" displaytext="Accueil 2" expand="false" type="slide" />
             <slidelink slideid="_player.5ZH8mbEOxz0.6n9OMltXkd9" displaytext="Mail" expand="false" type="slide" />
             <slidelink slideid="_player.5ZH8mbEOxz0.63OPm7KgyBp" displaytext="Choix Mail" expand="false" type="slide" />
